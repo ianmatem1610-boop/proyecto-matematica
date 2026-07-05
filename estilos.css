@@ -8,7 +8,7 @@ body {
     padding: 20px;
 }
 
-/* Encabezado */
+/* Encabezado de la pagina */
 header {
     text-align: center;
     background-color: #2c3e50;
@@ -27,7 +27,7 @@ main {
     margin: 0 auto;
 }
 
-/* Estilo para las secciones (Teoría y Simulador) */
+/* el estilo para las secciones de Teoría y Simulador */
 section {
     flex: 1;
     min-width: 300px;
@@ -37,7 +37,7 @@ section {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-/* Fórmulas destacadas */
+/*  las fórmulas destacadas */
 blockquote {
     background-color: #e8f4f8;
     border-left: 5px solid #2980b9;
@@ -46,7 +46,7 @@ blockquote {
     border-radius: 0 8px 8px 0;
 }
 
-/* Formulario */
+/*  el formulario */
 form {
     display: flex;
     flex-direction: column;
@@ -70,7 +70,7 @@ input:focus {
     outline: none;
 }
 
-/* Botón de calcular */
+/* Boton de calcular */
 button {
     background-color: #27ae60;
     color: white;
