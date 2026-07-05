@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio de Matemática Financiera</title>
+</head>
+<body>
+
+    <header>
+        <h1>Fundamentos de Matemática Financiera</h1>
+        <p>Aprende los conceptos básicos y simula un crédito en tiempo real.</p>
+    </header>
+
+    <main>
+        <section id="teoria">
+            <h2>¿Qué es el Interés Simple?</h2>
+            <p>El interés simple es el beneficio o costo que genera un capital inicial durante un período de tiempo, donde los intereses no se acumulan al capital.</p>
+            <blockquote>
+                <strong>Fórmula Básica:</strong> I = C * i * t <br>
+                <em>Donde: I = Interés, C = Capital Inicial, i = Tasa de interés, t = Tiempo</em>
+            </blockquote>
+        </section>
+
+        <section id="simulador">
+            <h2>Simulador de Crédito (Interés Simple)</h2>
+            <form id="form-credito">
+                <label for="capital">Capital Inicial ($):</label>
+                <input type="number" id="capital" placeholder="Ej. 1000" required>
+
+                <label for="tasa">Tasa de Interés Anual (%):</label>
+                <input type="number" id="tasa" placeholder="Ej. 12" required>
+
+                <label for="tiempo">Tiempo (en años):</label>
+                <input type="number" id="tiempo" placeholder="Ej. 2" required>
+
+                <button type="submit">Calcular Crédito</button>
+            </form>
+
+            <div id="resultado" style="margin-top: 20px; font-weight: bold;"></div>
+        </section>
+    </main>
+
+</body>
+</html>
