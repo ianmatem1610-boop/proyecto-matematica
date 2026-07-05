@@ -43,8 +43,53 @@
 
             <div id="resultado" style="margin-top: 20px; font-weight: bold;"></div>
         </section>
+
+        <section id="test-evaluacion">
+            <h2>Test de Autoevaluación</h2>
+            <p>Pon a prueba tus conocimientos sobre Matemática Financiera.</p>
+            
+            <form id="form-test">
+                <div class="pregunta">
+                    <p><strong>1. ¿Qué representa la 'C' en la fórmula del interés simple ($I = C \cdoti \cdott$)?</strong></p>
+                    <label><input type="radio" name="p1" value="incorrecto"> Costo total</label><br>
+                    <label><input type="radio" name="p1" value="correcto"> Capital Inicial</label><br>
+                    <label><input type="radio" name="p1" value="incorrecto"> Cantidad de tiempo</label>
+                </div>
+
+                <div class="pregunta">
+                    <p><strong>2. Si inviertes $1,000 a una tasa del 10% anual por 1 año, ¿cuánto interés ganas?</strong></p>
+                    <label><input type="radio" name="p2" value="incorrecto"> $10</label><br>
+                    <label><input type="radio" name="p2" value="correcto"> $100</label><br>
+                    <label><input type="radio" name="p2" value="incorrecto"> $1,100</label>
+                </div>
+
+                <div class="pregunta">
+                    <p><strong>3. En el interés simple, ¿los intereses se acumulan al capital para generar nuevos intereses?</strong></p>
+                    <label><input type="radio" name="p3" value="incorrecto"> Sí, siempre</label><br>
+                    <label><input type="radio" name="p3" value="correcto"> No, los intereses no se acumulan</label>
+                </div>
+
+                <div class="pregunta">
+                    <p><strong>4. ¿Qué significa la 't' en la fórmula de interés simple?</strong></p>
+                    <label><input type="radio" name="p4" value="incorrecto"> Tasa de interés</label><br>
+                    <label><input type="radio" name="p4" value="incorrecto"> Total a pagar</label><br>
+                    <label><input type="radio" name="p4" value="correcto"> Tiempo de la operación</label>
+                </div>
+
+                <div class="pregunta">
+                    <p><strong>5. ¿Cuál es el monto total (M) si el capital es $500 y el interés generado es $50?</strong></p>
+                    <label><input type="radio" name="p5" value="correcto"> $550</label><br>
+                    <label><input type="radio" name="p5" value="incorrecto"> $450</label><br>
+                    <label><input type="radio" name="p5" value="incorrecto"> $500</label>
+                </div>
+
+                <button type="submit" id="btn-evaluar">Calificar Test</button>
+            </form>
+
+            <div id="resultado-test" style="margin-top: 20px; font-weight: bold;"></div>
+        </section>
     </main>
-    <script src="script.js"></script>
+    <script src="script.js"></script>   
 </body>
 
 </html>
